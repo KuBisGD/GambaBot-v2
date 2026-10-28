@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use App\GambaBot\GambaBot;
 use Discord\Discord;
 use Discord\WebSockets\Event;
 use Discord\WebSockets\Intents;
@@ -13,13 +14,14 @@ require_once AUTO_LOADER;
 
 new Dotenv()->load(__DIR__ . '/.env');
 
-$discord = new Discord([
+// $discord = new Discord([
+GambaBot::initiate([
     'token' => $_ENV['BOT_TOKEN'],
     'loadAllMembers' => true,
     'intents' => Intents::getDefaultIntents() | Intents::GUILDS | Intents::GUILD_MEMBERS
 ]);
 
-$discord->on('init', function (Discord $discord): void {
+GambaBot::instance()->on('init', function (Discord $discord): void {
     
     $discord->on('heartbeat', function (): void {
         echo 'FOUND HB', PHP_EOL;
