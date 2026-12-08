@@ -6,8 +6,10 @@ use App\GambaBot\GambaBot;
 use Discord\Discord;
 use Discord\WebSockets\Intents;
 
+use function App\GambaBot\env;
+
 GambaBot::initiate([
-    'token' => $_ENV['BOT_TOKEN'],
+    'token' => env('BOT_TOKEN'),
     'loadAllMembers' => true,
     'intents' => Intents::getDefaultIntents() | Intents::GUILDS | Intents::GUILD_MEMBERS
 ]);
