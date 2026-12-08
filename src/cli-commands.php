@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace core
 {
 
-    use App\GambaBot\Cli\Attribute\Description;
-    use App\GambaBot\Cli\Attribute\Helper;
-    use App\GambaBot\Cli\Output\CMDOutput;
-    use App\GambaBot\Cli\Output\FontColor;
+    use GambaBot\Cli\Attribute\Description;
+    use GambaBot\Cli\Attribute\Helper;
+    use GambaBot\Cli\Output\CMDOutput;
+    use GambaBot\Cli\Output\FontColor;
     use ReflectionException;
     use ReflectionFunction;
 
@@ -59,8 +59,8 @@ namespace core
 namespace bot
 {
 
-    use App\GambaBot\Cli\Attribute\Helper;
-    use App\GambaBot\Cli\Attribute\Description;
+    use GambaBot\Cli\Attribute\Helper;
+    use GambaBot\Cli\Attribute\Description;
 
     #[Description(
         description: 'Displays a message to the console',

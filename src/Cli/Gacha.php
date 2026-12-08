@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Cli;
+namespace GambaBot\Cli;
 
-use App\GambaBot\Cli\Attribute\Helper;
-use App\GambaBot\Cli\Output\CMDOutput;
-use App\GambaBot\Cli\Output\FontColor;
+use GambaBot\Cli\Attribute\Helper;
+use GambaBot\Cli\Output\CMDOutput;
+use GambaBot\Cli\Output\FontColor;
 use ReflectionFunction;
 
 final class Gacha

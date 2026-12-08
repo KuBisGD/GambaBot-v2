@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot;
+namespace GambaBot;
 
 function env(string $value, mixed $default = null): mixed
 {

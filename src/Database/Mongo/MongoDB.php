@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Database\Mongo;
+namespace GambaBot\Database\Mongo;
 
 use MongoDB\Client;
 use MongoDB\Collection;
 
-use function App\GambaBot\env;
+use function GambaBot\env;
 
 /**
  * Undocumented class

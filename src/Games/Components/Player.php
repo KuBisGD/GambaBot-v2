@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Games\Components;
+namespace GambaBot\Games\Components;
 
-use App\GambaBot\User\Inventory\CurrencyInventory;
+use GambaBot\User\Inventory\CurrencyInventory;
 use Discord\Parts\User\User;
 use Stringable;
 use stdClass;

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-use App\GambaBot\GambaBot;
+use GambaBot\GambaBot;
 use Discord\Discord;
 use Discord\WebSockets\Intents;
 
-use function App\GambaBot\env;
+use function GambaBot\env;
 
 GambaBot::initiate([
     'token' => env('BOT_TOKEN'),

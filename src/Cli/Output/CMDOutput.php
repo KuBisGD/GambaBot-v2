@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Cli\Output;
+namespace GambaBot\Cli\Output;
 
 use ReflectionClass;
 use Stringable;

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Games\Components\Traits;
+namespace GambaBot\Games\Components\Traits;
 
-use App\GambaBot\Games\Components\Player;
+use GambaBot\Games\Components\Player;
 use InvalidArgumentException;
 use Generator;
 

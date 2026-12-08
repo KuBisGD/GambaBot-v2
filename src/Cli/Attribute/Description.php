@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Cli\Attribute;
+namespace GambaBot\Cli\Attribute;
 
 use Attribute;
-use App\GambaBot\Cli\Output\FontColor;
-use App\GambaBot\Cli\Output\CMDOutput;
+use GambaBot\Cli\Output\FontColor;
+use GambaBot\Cli\Output\CMDOutput;
 
 #[Attribute(Attribute::TARGET_FUNCTION)]
 final readonly class Description

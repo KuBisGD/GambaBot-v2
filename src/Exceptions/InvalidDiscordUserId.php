@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Exceptions;
+namespace GambaBot\Exceptions;
 
 /**
  * Represents an error for an invalid discord user id

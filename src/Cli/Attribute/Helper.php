@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Cli\Attribute;
+namespace GambaBot\Cli\Attribute;
 
 use Attribute;
 

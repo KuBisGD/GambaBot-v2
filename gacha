@@ -20,6 +20,6 @@ include __DIR__.'/src/cli-commands.php';
 define('COMMAND', 'php '.(array_last(str_replace('\\', '/', __FILE__) |> (fn ($file) => explode('/', $file)))));
 // ---------------------------------------------------
 
-App\GambaBot\Cli\Gacha::handle(
-    new App\GambaBot\Cli\ArgInput
+GambaBot\Cli\Gacha::handle(
+    new GambaBot\Cli\ArgInput
 );

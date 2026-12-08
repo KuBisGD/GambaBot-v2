@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\Games\Components;
+namespace GambaBot\Games\Components;
 
 abstract class Game
 {

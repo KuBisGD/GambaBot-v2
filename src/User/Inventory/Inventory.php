@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace App\GambaBot\User\Inventory;
+namespace GambaBot\User\Inventory;
 
-use App\GambaBot\User\Inventory\CurrencyInventory;
+use GambaBot\User\Inventory\CurrencyInventory;
 
 final readonly class Inventory
 {
